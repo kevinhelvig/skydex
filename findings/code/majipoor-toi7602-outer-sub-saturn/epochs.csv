@@ -1,0 +1,5 @@
+epoch_index,sector,pipeline,cadence,utc_date,t_mid_btjd,t_mid_err_d,bjd_tdb,depth_ppm,t14_hours,snr,event_type,notes
+0,S06,QLP,30min,2018-12-31,1485.40115,0.00248,2458485.40115,2637,8.60,22.0,full_transit,"Year 1 duotransit epoch 1 (Hawthorn+2024)"
+1,S33,QLP,10min,2021-01-09,2224.52182,0.00546,2459224.52182,3167,9.50,22.4,full_transit,"Year 3 duotransit epoch 2 (Hawthorn+2024)"
+2,S61,QLP,200s,2023-01-19,2963.64700,,2459963.64700,1467,,egress_only,egress,"Predicted transit egress observed at S61 start (BTJD 2963.69-2963.84)"
+3,S88,SPOC+QLP,2min+200s,2025-01-27,3702.76986,0.00405,2460702.76986,2328,9.27,12.3,full_transit,"New Year 7 recovery: SPOC 2-min 2328 ppm (12.3s), QLP 2897 ppm (20.9s); TPF offset 0.42 px (7.3s)"
