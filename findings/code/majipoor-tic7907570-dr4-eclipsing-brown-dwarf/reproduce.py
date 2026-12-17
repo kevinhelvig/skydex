@@ -561,7 +561,7 @@ def main() -> None:
 
     plt.tight_layout(rect=[0, 0, 1, 0.95])
     fig1_path = assets_dir / "tic7907570_dr4_bd_overview.webp"
-    fig.savefig(fig1_path, format="webp", dpi=180)
+    fig.savefig(fig1_path, format="webp", dpi=140, pil_kwargs={"quality": 78, "method": 6})
     plt.close(fig)
 
     # Figure 2: TPF stacked flux-difference images (S61 & S88)
