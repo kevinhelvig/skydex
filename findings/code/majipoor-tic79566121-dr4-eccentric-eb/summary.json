@@ -1,0 +1,76 @@
+{
+  "id": "majipoor-tic79566121-dr4-eccentric-eb",
+  "tic_id": 79566121,
+  "gaia_dr4_id": "4849445001229806848",
+  "ra_deg": 52.976208,
+  "dec_deg": -41.937725,
+  "tmag": 10.5088,
+  "gmag": 11.037716,
+  "contratio": 0.001451,
+  "distance_pc": 291.46,
+  "teff_k": 5313.0,
+  "rstar_rsun": 1.9152,
+  "mstar_msun": 0.91,
+  "ephemeris": {
+    "period_days": 20.1040149,
+    "period_err_days": 1.12e-05,
+    "period_err_sec": 0.97,
+    "t0_bjd_tdb": 2459139.095362,
+    "t0_err_days": 0.000477,
+    "n_eclipses": 6,
+    "baseline_years": 7.13,
+    "rms_oc_min": 1.37
+  },
+  "photometry": {
+    "primary_depth_ppm": 39625.7,
+    "primary_depth_err_ppm": 88.2,
+    "primary_snr": 449.1,
+    "secondary_phase_obs": 0.536,
+    "secondary_phase_dr4_pred": 0.59,
+    "secondary_depth_ppm": 186.3,
+    "secondary_depth_err_ppm": 57.5,
+    "secondary_snr": 3.2
+  },
+  "gaia_dr4_orbit": {
+    "solution_type": "AstroSpectroSB1",
+    "period_days": 20.105739,
+    "period_err_days": 0.001962,
+    "period_consistency_sigma": 0.88,
+    "phase_consistency_sigma": 0.12,
+    "eccentricity": 0.32592,
+    "k1_kms": 24.5328,
+    "inclination_deg": 92.096,
+    "omega_deg": 65.447
+  },
+  "dynamical_companion_mc50k": {
+    "m2_msun": 0.3456,
+    "m2_err_msun": 0.0275,
+    "r2_rsun": 0.382,
+    "r2_err_rsun": 0.022,
+    "rho2_gcm3": 8.7,
+    "rho2_err_gcm3": 1.7
+  },
+  "tpf_localization": {
+    "S03": {
+      "classification": "ON_TARGET",
+      "offset_pixels": 0.21,
+      "offset_arcsec": 4.4,
+      "target_pixel_snr": 8.1,
+      "peak_pixel_snr": 10.7
+    },
+    "S31": {
+      "classification": "ON_TARGET",
+      "offset_pixels": 0.2,
+      "offset_arcsec": 4.3,
+      "target_pixel_snr": 117.9,
+      "peak_pixel_snr": 117.9
+    }
+  },
+  "prior_art": {
+    "status": "CLEAR",
+    "simbad": "None (not listed)",
+    "vsx": "empty_valid",
+    "asassn": "empty_valid",
+    "gaia_dr3_veb": "empty_valid"
+  }
+}
