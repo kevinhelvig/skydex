@@ -1,7 +1,7 @@
 ---
 id: majipoor-tic165413845-tyc1979-dr4-eccentric-eb
 name: "TYC 1979-99-1 (TIC 165413845 / Gaia DR4 735368430517445120): Discovery of an Uncatalogued High-Eccentricity Total Eclipsing Binary (e = 0.524, 0.253 M_sun, 0.265 R_sun, P = 16.654 d)"
-short_description: "TESS S48 + Gaia DR4 AstroSpectroSB1 discovery of an 8.13% flat-bottomed total eclipse from a 0.253 M_sun M-dwarf on a high-eccentricity (e = 0.524) orbit"
+short_description: "TESS S48 + Gaia DR4 discovery of an 8.13% flat-bottomed eccentric (e=0.524) eclipsing binary (0.253 M_sun)"
 claim: "Targeted inferior-conjunction transit search over Gaia DR4 combined astrometric-spectroscopic orbits (gaiadr4.nss_two_body_orbit, AstroSpectroSB1) reveals a previously uncatalogued 81,278 ± 362 ppm (225σ) flat-bottomed total eclipse around the isolated solar-type star TYC 1979-99-1 (TIC 165413845; T = 11.68, G = 12.10, d = 269.5 ± 3.0 pc, Teff = 5708 ± 139 K, R* = 0.928 ± 0.052 R_sun, M* = 1.02 ± 0.13 M_sun, TIC contratio = 0.00027) in TESS Sector 48 (2 total eclipses separated by P_TESS = 16.65418 ± 0.00071 d, T0 = 2459618.13235 ± 0.00050 BJD_TDB, T14 ≈ 2.50 h). The TESS eclipse separation and epoch lock onto the Gaia DR4 AstroSpectroSB1 high-eccentricity orbit (P = 16.6563 ± 0.0018 d, K1 = 20.85 ± 0.87 km/s, e = 0.5242 ± 0.0314, ω = 149.15°, i = 85.45 ± 8.78°) within 1.10σ in period and 1.27σ in inferior-conjunction phase. Unbiased TESScut FFI flux-difference imaging in Sector 48 confirms an on-target origin (0.66 px / 13.8\", target pixel 5.4σ, peak 11.1σ; nearest TIC neighbor is 55.2\" away at T = 20.46). A 50,000-sample Monte Carlo propagation combining the Gaia DR4 astrometric inclination, RV semi-amplitude, and TESS total eclipse depth yields an absolute dynamical companion mass M2 = 0.2531 ± 0.0252 M_sun, radius R2 = 0.265 ± 0.015 R_sun, and bulk density ρ2 = 19.2 ± 3.9 g/cm³."
 claim_type: discovery
 kind: eclipsing binary
@@ -85,6 +85,8 @@ known_check:
     - "Villanova TESS Eclipsing Binary Catalog (not listed)"
     - "AAVSO VSX & ASAS-SN Variable Stars (60\" cone: EMPTY_VALID)"
     - "ESA Gaia DR3 vari_eclipsing_binary (source_id=735368430517445120: EMPTY_VALID)"
+    - "OpenAlex & arXiv literature search (2026-12-18: 0 works for TYC 1979-99-1, TIC 165413845, or Gaia DR4 735368430517445120)"
+    - "Skydex internal deduplication (0 matches across 1,575 existing findings)"
 ---
 
 ## Summary

@@ -56,18 +56,24 @@ DR4_SIGNIFICANCE = 13.72279
 
 SECTORS = [48]
 SLUG = "majipoor-tic165413845-tyc1979-dr4-eccentric-eb"
-BATCH_ROOT = Path("/home/kevinhelvig/projet_majipoor/results/skydex_pr_batch5/findings")
+BATCH_ROOT = Path(__file__).resolve().parents[2]
 CODE_DIR = BATCH_ROOT / "code" / SLUG
 ASSET_DIR = BATCH_ROOT / "assets" / SLUG
 TESSCUT_URL = "https://mast.stsci.edu/tesscut/api/v0.1/astrocut"
 
 
-def save_webp(fig: plt.Figure, out_webp: Path, dpi: int = 200) -> None:
+def save_webp(fig: plt.Figure, out_webp: Path, dpi: int = 160, max_kb: int = 140) -> None:
     buf = io.BytesIO()
     fig.savefig(buf, format="png", dpi=dpi, facecolor=fig.get_facecolor())
     buf.seek(0)
     out_webp.parent.mkdir(parents=True, exist_ok=True)
-    Image.open(buf).save(out_webp, format="WEBP", quality=92, method=6)
+    im = Image.open(buf)
+    for scale, q in ((1.0, 86), (0.85, 82), (0.72, 80), (0.60, 78)):
+        w, h = int(im.width * scale), int(im.height * scale)
+        im_r = im.resize((w, h), Image.Resampling.LANCZOS) if scale < 1.0 else im
+        im_r.save(out_webp, format="WEBP", quality=q, method=6)
+        if out_webp.stat().st_size <= max_kb * 1024:
+            return
 
 
 def exact_secondary_phase(ecc: float, omega_deg: float) -> float:
